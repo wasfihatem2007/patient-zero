@@ -1,3 +1,0 @@
-streamlit>=1.40
-qrcode[pil]
-google-genai>=3.8.0
